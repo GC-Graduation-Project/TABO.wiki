@@ -60,3 +60,8 @@ python main.py --source [your_music_sheet_image_file]
   <summary>Sheet Recognition</summary>
   <!-- 내용 -->
 </details>
+
+<details>
+  <summary>Music Recognition</summary>
+  <!-- 내용 -->
+</details>
