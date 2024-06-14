@@ -52,3 +52,7 @@
 pip install -r requirements.txt
 pip install pyppeteer // not work install pyppeteer in requirements.txt
 
+## Usage
+```bash
+python main.py --source [your_music_sheet_image_file]
+```
