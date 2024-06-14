@@ -15,11 +15,12 @@
 
 ## Collaborators
 
-| ID        | Name             | Email                |
+| ID        | Name             | Email                | Role                |
 |-----------|------------------|----------------------|
-| 201735837 | Park-Chanbin(박찬빈) | parks4754@gmail.com  |
-| 201833299 | Heo-Seoyoon(허서윤) | seoyoon130@naver.com |
-
+| 201935113 | Lee-HanSeul(이한슬) | parks4754@gmail.com  | Music Recognition  |
+| 201935075 | Yang-JunHyoung(양준형) | yangkun053@gachon.ac.kr | Sheet Recognition  |
+| 201935125 | Jung-GyuWon(정규원) | kcc0520@gachon.ac.kr  | Sheet Recognition  |
+| 202135563 | Lee-EunSeo(허서윤) | silverl@gachon.ac.kr | Music Recognition  |
 
 ## Technology stack
 
@@ -34,9 +35,10 @@
 
 ## Using Open Source
 
+- Yolov5 ([https://github.com/ultralytics/yolov5]
+- [mido](https://github.com/mido/mido)
 - Yolov5 ([https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5))
-
-
+- Yolov5 ([https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5))
 
 ## 설치
 
