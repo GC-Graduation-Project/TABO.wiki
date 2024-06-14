@@ -37,8 +37,8 @@
 
 - Yolov5 ([https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5))
 - mido ([https://github.com/mido/mido](https://github.com/mido/mido))
-- basic-pitch([https://github.com/spotify/basic-pitch](https://github.com/spotify/basic-pitch))
-- [vextab]([https://github.com/0xfe/vextab] (https://github.com/0xfe/vextab))
+- basic-pitch ([https://github.com/spotify/basic-pitch](https://github.com/spotify/basic-pitch))
+- vextab ([https://github.com/0xfe/vextab] (https://github.com/0xfe/vextab))
 ## 설치
 
 ```bash
