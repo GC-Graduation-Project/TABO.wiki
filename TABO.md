@@ -66,35 +66,10 @@ python main.py --source [your_music_sheet_image_file]
   <!-- 내용 -->
 </details>
 
-# **📦Data**
-## **Deepscore V2**
-https://tuggeluk.github.io/deepscores/
-<div align=center>
-<img src="https://i.ibb.co/bRrkP1T/Untitled-4.png">
-</div>
+# **Dataset**
+https://universe.roboflow.com/gcu-hgo0g/pitch_de
+https://universe.roboflow.com/gachon-university-4zxlw/music-sheets
 
-```
-# Example code
-.
-|-- deepscores_test.json
-|-- deepscores_train.json
-|-- images
-|   |-- image1.png
-|   |-- image2.png
-|   `-- ...
-|-- instance
-|   |-- image1.png
-|   |-- image2.png
-|   `-- ...
-|-- segmentation
-|   |-- image1.png
-|   |-- image2.png
-|   `-- ...
-|-- deepscores_test.json
-`-- deepscores_train.json
-```
-
-<br></br>
 
 # **🔑Modeling**
 <div align=center>
