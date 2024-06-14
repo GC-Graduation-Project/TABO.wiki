@@ -35,9 +35,9 @@
 
 ## Using Open Source
 
-- Yolov5 ([https://github.com/ultralytics/yolov5]
--[mido](https://github.com/mido/mido) https://github.com/mido/mido
 - Yolov5 ([https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5))
+-mido ([https://github.com/mido/mido] (https://github.com/mido/mido))
+- Yolov5 ([https://github.com/ultralytics/yolov5])
 - Yolov5 ([https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5))
 
 ## 설치
