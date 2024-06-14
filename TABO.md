@@ -24,21 +24,27 @@
 
 ## Technology stack
 
-- Node.js
 - Python
 - Pytorch
 - OpenCV
 - Basic Pitch
 - Mido
 - YOLOv5
-- Flutter
+- Pypeteer
+
+## How it works
+![제목 없는 다이어그램 drawio (7)](https://github.com/GC-Graduation-Project/LOGIC/assets/118448112/62a79c38-7f0f-4c48-8300-ad28e5c17663)
 
 ## Using Open Source
+
+
 
 - Yolov5 ([https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5))
 - mido ([https://github.com/mido/mido](https://github.com/mido/mido))
 - basic-pitch ([https://github.com/spotify/basic-pitch](https://github.com/spotify/basic-pitch))
 - vextab (https://github.com/0xfe/vextab)
+
+
 ## 설치
 
 ```bash
