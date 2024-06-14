@@ -56,8 +56,7 @@ python main.py --source [your_music_sheet_image_file]
 ```
 
 ## Usage
-> Sheet Recognition
 <details>
-  <summary>첫번째토글</summary>
+  <summary>Sheet Recognition</summary>
   <!-- 내용 -->
 </details>
