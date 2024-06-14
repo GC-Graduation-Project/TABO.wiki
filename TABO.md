@@ -52,7 +52,7 @@ pip install pyppeteer // not work install pyppeteer in requirements.txt
 ```
 ## Launch
 ```bash
-python main.py --source [your_music_sheet_image_file]
+python main.py --source [your_music_sheet_image_or_audio_file]
 ```
 
 ## Usage
