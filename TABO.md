@@ -38,8 +38,6 @@
 
 ## Using Open Source
 
-
-
 - Yolov5 ([https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5))
 - mido ([https://github.com/mido/mido](https://github.com/mido/mido))
 - basic-pitch ([https://github.com/spotify/basic-pitch](https://github.com/spotify/basic-pitch))
@@ -52,7 +50,14 @@
 pip install -r requirements.txt
 pip install pyppeteer // not work install pyppeteer in requirements.txt
 ```
-## Usage
+## Launch
 ```bash
 python main.py --source [your_music_sheet_image_file]
 ```
+
+## Usage
+# Sheet Recognition
+<details>
+  <summary>첫번째토글</summary>
+  <!-- 내용 -->
+</details>
