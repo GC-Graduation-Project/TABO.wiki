@@ -77,37 +77,11 @@ python main.py --source [your_music_sheet_image_file]
 </div>
 
 ## **1. Model**
-### **Yolo v7**
-https://github.com/WongKinYiu/yolov7
+### **Yolo v5**
+https://github.com/ultralytics/yolov5
 
-## **2. Pre-processing**
-> dataset을 그대로 학습시킬 경우 불필요한 정보가 많아 전처리 과정이 필요했습니다.
-<div align=center>
-<img src="https://i.ibb.co/y4MbcVB/2023-02-08-155421.png" height=70% width=70%>
-</div>
+## **2. Train**
 
-악상기호와 음표만 남기기 위해 오선지의 위치 정보만 저장한 후 삭제합니다.
-이후 악보를 이진화하여 필요한 정보만 추출한 후 학습시킵니다.
+![pitch](https://github.com/GC-Graduation-Project/LOGIC/assets/118448112/c92c129a-4de5-478a-b88c-804f6be9bfb3)
 
-## **3. Post-processing**
-> model의 prediction을 기반으로 연주할 때 필요한 정보를 계산합니다.
 
-<div align=center>
-<img src="https://i.ibb.co/XtzXBp7/2023-02-08-155311.png" height=70% width=70%>
-</div>
-
-- conversion from yolo: 정규화된 bbox 좌표를 일반 악보 좌표로 변환합니다.
-- merge bbox: 한 음표나 기호를 여러번 예측했다면 하나로 합칩니다.
-- noise removal: 예측 결과의 noise를 제거합니다.
-- beat detection: 음표의 박자 정보를 계산합니다.
-- measure calculation: 음표가 몇번째 마디에 속해있는지 계산합니다.
-- pitch detection: 계이름을 반환합니다.
-- SFN(Sharp Flat Natural) detection: 조표를 적용합니다.
-
-## **4. Conversion to MusicXML**
-> post processing 결과를 MusicXML 형식으로 변환합니다.
-<div align=center>
-<img src="https://i.ibb.co/HD0bBVT/2023-02-08-155532.png" height=70% width=70%>
-</div>
-
-<br></br>
