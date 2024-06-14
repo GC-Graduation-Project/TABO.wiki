@@ -46,9 +46,9 @@
 - vextab (https://github.com/0xfe/vextab)
 
 
-## 설치
+## Installation
 
 ```bash
 pip install -r requirements.txt
-
+pip install pyppeteer // not work install pyppeteer in requirements.txt
 
