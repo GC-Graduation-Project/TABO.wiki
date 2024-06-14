@@ -16,7 +16,7 @@
 ## Collaborators
 
 | ID        | Name             | Email                | Role                |
-|-----------|------------------|----------------------|
+|-----------|------------------|----------------------|----------------------|
 | 201935113 | Lee-HanSeul(이한슬) | parks4754@gmail.com  | Music Recognition  |
 | 201935075 | Yang-JunHyoung(양준형) | yangkun053@gachon.ac.kr | Sheet Recognition  |
 | 201935125 | Jung-GyuWon(정규원) | kcc0520@gachon.ac.kr  | Sheet Recognition  |
