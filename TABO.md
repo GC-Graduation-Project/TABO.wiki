@@ -72,9 +72,6 @@ python main.py --source [your_music_sheet_image_file]
 
 
 # **🔑Modeling**
-<div align=center>
-<img src="https://i.ibb.co/vkDJhww/Untitled-1.png">
-</div>
 
 ## **1. Model**
 ### **Yolo v5**
