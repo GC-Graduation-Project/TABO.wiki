@@ -134,7 +134,10 @@ python main.py --source [your_music_sheet_image_or_audio_file]
 - ```md.beat_extraction(normalized_images)``` : Input Normalize Images and Using object Detect and Interference BeatDetection Model return recognition list, note list, rest list
 - ```pitchDetection.detect1(cv2.cvtColor(cv2.bitwise_not(image_0), cv2.COLOR_GRAY2BGR))``` : return Clef List
 - ```md.pitch_extraction(stave_list, normalized_images, clef_list)``` : Using stave_list, normalized images, clef list Interference Pitch Detection Model return note list, pitch list
-- ```src = cv2.imread(source)``` : Image Load
+- ```python
+  rec_list = fs.standardize_sharps(rec_list)
+  note_list2 = fs.standardize_keysharps(note_list2)
+  rec_list, note_list2 = fs.synchronize_sharps_and_keysharps(rec_list, note_list2) 
 - ```src = cv2.imread(source)``` : Image Load
 - ```src = cv2.imread(source)``` : Image Load
 
