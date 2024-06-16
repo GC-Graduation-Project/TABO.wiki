@@ -101,8 +101,7 @@ python main.py --source [your_music_sheet_image_or_audio_file]
 ## Usage
 <details>
   <summary>Sheet Recognition</summary>
-  
-  ```python
+ 
   import cv2
   import numpy as np
   import functions as fs
@@ -126,7 +125,6 @@ python main.py --source [your_music_sheet_image_or_audio_file]
 
   sen = fs.convert_to_sentence(final_list)
 </details>
-```
 
 <details>
   <summary>Music Recognition</summary>
