@@ -45,6 +45,9 @@ https://github.com/GC-Graduation-Project/FE
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
 </div>
 
+![image 1](https://github.com/GC-Graduation-Project/LOGIC/assets/118448112/0df604f8-3950-4aca-8872-33827d102b4f)
+
+
 <hr/>
 
 ### **Back-End**
