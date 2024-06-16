@@ -99,6 +99,7 @@ python main.py --source [your_music_sheet_image_or_audio_file]
 ```
 
 ## Usage
+<br>
 <details>
   <summary>Sheet Recognition</summary>
 
