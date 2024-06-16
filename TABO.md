@@ -49,6 +49,25 @@
 ### **Back-End**
 - https://github.com/GC-Graduation-Project/BE
 
+### Languages
+<div>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+</div>
+
+### Frameworks
+<div>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+</div>
+
+### Deap Learning
+<div>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
+<img src="https://img.shields.io/badge/yolo-00FFFF?style=for-the-badge&logo=yolo&logoColor=black">
+</div>
+
 ## How it works
 <img width="2101" alt="image" src="https://github.com/GC-Graduation-Project/LOGIC/assets/118448112/62a79c38-7f0f-4c48-8300-ad28e5c17663">
 
