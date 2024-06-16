@@ -196,9 +196,10 @@ There are sharps that are caught and some that are missed, so we need to synchro
 - ```output = [(i['type']),(i['note']),(i['time']),(i['channel'])]``` : Store necessary information in output
 - ```clean_midi = [output[i] for i in range(len(output)) if output[i][0] == 'note_on' or (output[i][0] == 'note_off' and not any(entry['note'] == output[i][1] and entry['time'] == output[i][2] for entry in on_air))]``` : Calculate and organize data based on note_on and note_off times
   
-- ```midi_note_to_name(midi_note)``` : Convert MIDI note numbers to note names
-- ```duration_to_rhythmic_name(duration)``` : Convert durations to rhythmic names
+- ```midi_note_to_name(midi_note)``` : Convert MIDI note numbers to note names ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B']
+- ```duration_to_rhythmic_name(duration)``` : Convert durations to rhythmic names {'sixteen_note','eight_note','eight_note_dot','quarter_note','quarter_note_dot','half_note','half_note_dot','whole_note'}
 - ```rest_duration_to_rhythmic_name(rest_duration)``` : Convert rest durations to rhythmic names
+{'sixteen_rest', 'eight_rest', 'eight_rest_dot', 'quarter_rest', 'quarter_rest_dot', 'half_rest', 'half_rest_dot', 'whole_rest'}
 
 - ```output_notes_chunked = ([rhythmic_name, note_name])``` : Create list of tuples containing `rhythmic_name` and `note_name`
 - ```temp = convert_to_sentence(output_notes_chunked)``` : return Vextab Code
