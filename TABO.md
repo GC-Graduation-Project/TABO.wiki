@@ -150,7 +150,7 @@ There are sharps that are caught and some that are missed, so we need to synchro
 - ```fs.convert_to_sentence(final_list)``` : return Vextab Code
 
 </details>
-
+<br>
 <details>
   <summary>Music Recognition</summary>
   <!-- 내용 -->
