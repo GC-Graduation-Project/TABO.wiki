@@ -155,6 +155,8 @@ There are sharps that are caught and some that are missed, so we need to synchro
   <!-- 내용 -->
 </details>
 
+<br>
+
 ## **Dataset**
 - Pitch Detection Dataset https://universe.roboflow.com/gcu-hgo0g/pitch_de
 - Beat Detection Dataset https://universe.roboflow.com/gachon-university-4zxlw/music-sheets
