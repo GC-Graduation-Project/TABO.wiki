@@ -13,16 +13,6 @@
 - **음원 인식**: basic-pitch와 mido를 통해 음원 인식을 수행합니다.
 - **악보 변환**: 인식된 결과를 토대로 Vextab을 통해 타브 악보 변환 후 이미지 출력을 수행합니다.
 
-## Technology stack
-
-- Python
-- Pytorch
-- OpenCV
-- Basic Pitch
-- Mido
-- YOLOv5
-- Pypeteer
-
 ## **Application**
 ### **Front-End**
 https://github.com/GC-Graduation-Project/FE
@@ -86,6 +76,17 @@ https://github.com/GC-Graduation-Project/BE
 | 201935113 | Lee-HanSeul(이한슬) | parks4754@gmail.com  | Music Recognition  |
 | 201935125 | Jung-GyuWon(정규원) | kcc0520@gachon.ac.kr  | Sheet Recognition  |
 | 202135563 | Lee-EunSeo(이은서) | silverl@gachon.ac.kr | Music Recognition  |
+
+## Technology stack
+
+- Python
+- Pytorch
+- OpenCV
+- Basic Pitch
+- Mido
+- YOLOv5
+- Pypeteer
+- Demucs
 
 ## Installation
 
