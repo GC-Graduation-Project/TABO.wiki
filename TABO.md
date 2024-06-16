@@ -139,8 +139,10 @@ python main.py --source [your_music_sheet_image_or_audio_file]
   note_list2 = fs.standardize_keysharps(note_list2)
   rec_list, note_list2 = fs.synchronize_sharps_and_keysharps(rec_list, note_list2)
 There are sharps that are caught and some that are missed, so we need to synchronize them. Therefore, we adjust the number of sharps in the rec and note2 lists to match. After that, we compare the two lists again to perform the final synchronization of the number of sharps.
-- ```src = cv2.imread(source)``` : Image Load
-- ```src = cv2.imread(source)``` : Image Load
+- ```md.process_pitches(rec_list, pitch_list)``` : Input Beat Detection recognition list, Pitch Detection recognition list and update and merging thier list
+- ```md.update_notes(note_list2, note_list)``` : Input Beat Detection note list, Pitch Detection note list and update and merging thier list
+- ```md.merge_lists(rec_list, note_list2, pitch_list)``` : total final merging list
+- ```fs.convert_to_sentence(final_list)``` : return Vextab Code
 
 </details>
 
