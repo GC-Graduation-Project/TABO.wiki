@@ -127,6 +127,9 @@ python main.py --source [your_music_sheet_image_or_audio_file]
   sen = fs.convert_to_sentence(final_list)
 
 ```
+
+- ```src = cv2.imread(source)``` : Image Load
+
 </details>
 
 <details>
