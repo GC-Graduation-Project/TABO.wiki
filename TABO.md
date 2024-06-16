@@ -125,8 +125,9 @@ python main.py --source [your_music_sheet_image_or_audio_file]
   final_list = md.merge_lists(rec_list, note_list2, pitch_list)
 
   sen = fs.convert_to_sentence(final_list)
-</details>
+
 ```
+</details>
 
 <details>
   <summary>Music Recognition</summary>
