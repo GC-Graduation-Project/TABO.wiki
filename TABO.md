@@ -34,7 +34,7 @@
 
 # **Application**
 ### **Front-End**
-- https://github.com/GC-Graduation-Project/FE
+https://github.com/GC-Graduation-Project/FE
 ### Languages
 <div>
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
@@ -45,9 +45,10 @@
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
 </div>
 
+<hr/>
 
 ### **Back-End**
-- https://github.com/GC-Graduation-Project/BE
+https://github.com/GC-Graduation-Project/BE
 
 ### Languages
 <div>
