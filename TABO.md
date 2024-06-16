@@ -156,11 +156,53 @@ There are sharps that are caught and some that are missed, so we need to synchro
 
   ```python
   import os
-  from basic_pitch.inference import predict_and_save
-  from mido import MidiFile
   import numpy as np
+  from basic_pitch.inference import predict_and_save
+  from mido_ import process_midi_file
+  from mido import MidiFile
+  
+  input_audio_path = "resources/{music_name}.mp3"
+  output_directory = os.getcwd()
+  save_midi = True
+  predict_and_save([input_audio_path], output_directory, save_midi)
+
+  expected_midi_file_name = f"{base_name}_basic_pitch.mid"
+  midi_file_path = os.path.join(output_directory, expected_midi_file_name)
+  
+  mid = MidiFile(midi_file_path)
+  mididict = (i.dict() for i in mid if i.type in ('note_on', 'note_off', 'time_signature'))
+  output = [(i['type']),(i['note']),(i['time']),(i['channel'])]
+  clean_midi = [output[i] for i in range(len(output)) if output[i][0] == 'note_on' or (output[i][0] == 'note_off' and not any(entry['note'] == output[i][1] and entry['time'] == output[i][2] for entry in on_air))]
+  
+  midi_note_to_name(midi_note)
+  duration_to_rhythmic_name(duration)
+  rest_duration_to_rhythmic_name(rest_duration)
+
+  output_notes_chunked = ([rhythmic_name, note_name])
+  temp = convert_to_sentence(output_notes_chunked)
 
 ```
+
+- ```input_audio_path = "resources/{music_name}.mp3"``` : Load audio file
+- ```output_directory = os.getcwd()``` : Select the output path
+- ```save_midi = True``` : Set `True` to save midi
+- ```predict_and_save([input_audio_path], output_directory, save_midi)``` : Detect `input_audio_path` and save midi to `output_directory`
+
+- ```expected_midi_file_name = f"{base_name}_basic_pitch.mid"``` : Search saved midi file
+- ```midi_file_path = os.path.join(output_directory, expected_midi_file_name)``` : Create file path in Python
+  
+- ```mid = MidiFile(midi_file_path)``` : Load midi file to mid
+- ```mididict = (i.dict() for i in mid if i.type in ('note_on', 'note_off', 'time_signature'))``` : Store all note_on/note_off events in dictionary
+- ```output = [(i['type']),(i['note']),(i['time']),(i['channel'])]``` : Store necessary information in output
+- ```clean_midi = [output[i] for i in range(len(output)) if output[i][0] == 'note_on' or (output[i][0] == 'note_off' and not any(entry['note'] == output[i][1] and entry['time'] == output[i][2] for entry in on_air))]``` : Calculate and organize data based on note_on and note_off times
+  
+- ```midi_note_to_name(midi_note)``` : Convert MIDI note numbers to note names
+- ```duration_to_rhythmic_name(duration)``` : Convert durations to rhythmic names
+- ```rest_duration_to_rhythmic_name(rest_duration)``` : Convert rest durations to rhythmic names
+
+- ```output_notes_chunked = ([rhythmic_name, note_name])``` : Create list of tuples containing `rhythmic_name` and `note_name`
+- ```temp = convert_to_sentence(output_notes_chunked)``` : return Vextab Code
+
 </details>
 
 <br>
