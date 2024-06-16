@@ -111,12 +111,12 @@ python main.py --source [your_music_sheet_image_or_audio_file]
   <!-- 내용 -->
 </details>
 
-# **Dataset**
+## **Dataset**
 - Pitch Detection Dataset https://universe.roboflow.com/gcu-hgo0g/pitch_de
 - Beat Detection Dataset https://universe.roboflow.com/gachon-university-4zxlw/music-sheets
 
 
-# **Modeling**
+## **Modeling**
 
 ## **1. Model**
 ### **Yolo v5**
