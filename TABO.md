@@ -55,8 +55,6 @@ https://github.com/GC-Graduation-Project/BE
 
 ![image](https://github.com/GC-Graduation-Project/LOGIC/assets/118448112/6dc40f52-e3e9-45f5-9ad5-1a40cb15852f)
 
-<hr/>
-
 ## How it works
 <img width="2101" alt="image" src="https://github.com/GC-Graduation-Project/LOGIC/assets/118448112/0b6af663-3fe5-46a3-9327-6205337f6049">
 
