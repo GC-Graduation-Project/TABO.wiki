@@ -32,7 +32,7 @@
 - YOLOv5
 - Pypeteer
 
-# **Application**
+## **Application**
 ### **Front-End**
 https://github.com/GC-Graduation-Project/FE
 ### Languages
