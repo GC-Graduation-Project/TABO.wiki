@@ -153,7 +153,14 @@ There are sharps that are caught and some that are missed, so we need to synchro
 <br>
 <details>
   <summary>Music Recognition</summary>
-  <!-- 내용 -->
+
+  ```python
+  import os
+  from basic_pitch.inference import predict_and_save
+  from mido import MidiFile
+  import numpy as np
+
+```
 </details>
 
 <br>
