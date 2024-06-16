@@ -102,6 +102,10 @@ python main.py --source [your_music_sheet_image_or_audio_file]
 <details>
   <summary>Sheet Recognition</summary>
 
+```bash
+git pull
+```
+
   ```python
   import cv2
   import numpy as np
