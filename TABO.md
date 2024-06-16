@@ -105,7 +105,26 @@ python main.py --source [your_music_sheet_image_or_audio_file]
 import numpy as np
 import functions as fs
 import modules as md
-import pitchDetection</code>
+import pitchDetection
+
+src = cv2.imread(source)
+image = md.deskew(src)
+image_0, subimages = md.remove_noise(image)
+normalized_images, stave_list = md.digital_preprocessing(image_0, subimages)
+rec_list, note_list, rest_list = md.beat_extraction(normalized_images)
+clef_list = pitchDetection.detect1(cv2.cvtColor(cv2.bitwise_not(image_0), cv2.COLOR_GRAY2BGR))
+note_list2, pitch_list = md.pitch_extraction(stave_list, normalized_images, clef_list)
+rec_list = fs.standardize_sharps(rec_list)
+note_list2 = fs.standardize_keysharps(note_list2)
+rec_list, note_list2 = fs.synchronize_sharps_and_keysharps(rec_list, note_list2)
+
+md.process_pitches(rec_list, pitch_list)
+md.update_notes(note_list2, note_list)
+final_list = md.merge_lists(rec_list, note_list2, pitch_list)
+
+sen = fs.convert_to_sentence(final_list)
+
+</code>
 </details>
 
 <details>
