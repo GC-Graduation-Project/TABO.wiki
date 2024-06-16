@@ -103,7 +103,7 @@ python main.py --source [your_music_sheet_image_or_audio_file]
   <summary>Sheet Recognition</summary>
 
 ```bash
-git pull
+[git pull](https://github.com/GC-Graduation-Project/LOGIC.git)
 ```
 
   ```python
