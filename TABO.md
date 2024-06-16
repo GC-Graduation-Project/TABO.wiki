@@ -101,11 +101,11 @@ python main.py --source [your_music_sheet_image_or_audio_file]
 ## Usage
 <details>
   <summary>Sheet Recognition</summary>
-  <code>import cv2
+  ```import cv2
 import numpy as np
 import functions as fs
 import modules as md
-import pitchDetection</code>
+import pitchDetection```
 </details>
 
 <details>
