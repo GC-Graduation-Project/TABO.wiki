@@ -131,8 +131,9 @@ python main.py --source [your_music_sheet_image_or_audio_file]
 - ```src = cv2.imread(source)``` : Image Load
 - ```md.remove_noise(image)``` : Remove Noise. return Image(Remove Noise) and parsing image divide staff(보표)
 - ```md.digital_preprocessing(image_0, subimages)``` : Standard staff distance. return normalize image list and each subImage staff List.
-- ```md.beat_extraction(normalized_images)``` : Input Normalize Images and Using object Detect and Interference Using Model return recognition list, note list, rest list
-- ```src = cv2.imread(source)``` : Image Load
+- ```md.beat_extraction(normalized_images)``` : Input Normalize Images and Using object Detect and Interference BeatDetection Model return recognition list, note list, rest list
+- ```pitchDetection.detect1(cv2.cvtColor(cv2.bitwise_not(image_0), cv2.COLOR_GRAY2BGR))``` : return Clef List
+- ```md.pitch_extraction(stave_list, normalized_images, clef_list)``` : Using stave_list, normalized images, clef list Interference Pitch Detection Model return note list, pitch list
 - ```src = cv2.imread(source)``` : Image Load
 - ```src = cv2.imread(source)``` : Image Load
 - ```src = cv2.imread(source)``` : Image Load
