@@ -34,8 +34,20 @@
 
 # **Application**
 ### **Front-End**
-### **Back-End**
+- https://github.com/GC-Graduation-Project/FE
+### Languages
+<div>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
+</div>
 
+### Frameworks
+<div>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
+</div>
+
+
+### **Back-End**
+- https://github.com/GC-Graduation-Project/BE
 
 ## How it works
 <img width="2101" alt="image" src="https://github.com/GC-Graduation-Project/LOGIC/assets/118448112/62a79c38-7f0f-4c48-8300-ad28e5c17663">
