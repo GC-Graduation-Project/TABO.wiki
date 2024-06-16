@@ -67,6 +67,7 @@ https://github.com/GC-Graduation-Project/BE
 - mido ([https://github.com/mido/mido](https://github.com/mido/mido))
 - basic-pitch ([https://github.com/spotify/basic-pitch](https://github.com/spotify/basic-pitch))
 - vextab (https://github.com/0xfe/vextab)
+- demucus (https://github.com/facebookresearch/demucs)
 
 ## Collaborators
 
