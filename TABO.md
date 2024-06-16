@@ -137,7 +137,8 @@ python main.py --source [your_music_sheet_image_or_audio_file]
 - ```python
   rec_list = fs.standardize_sharps(rec_list)
   note_list2 = fs.standardize_keysharps(note_list2)
-  rec_list, note_list2 = fs.synchronize_sharps_and_keysharps(rec_list, note_list2) 
+  rec_list, note_list2 = fs.synchronize_sharps_and_keysharps(rec_list, note_list2)
+: 111
 - ```src = cv2.imread(source)``` : Image Load
 - ```src = cv2.imread(source)``` : Image Load
 
