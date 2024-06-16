@@ -69,6 +69,8 @@ https://github.com/GC-Graduation-Project/BE
 <img src="https://img.shields.io/badge/yolo-00FFFF?style=for-the-badge&logo=yolo&logoColor=black">
 </div>
 
+![image](https://github.com/GC-Graduation-Project/LOGIC/assets/118448112/6dc40f52-e3e9-45f5-9ad5-1a40cb15852f)
+
 <hr/>
 
 ## How it works
